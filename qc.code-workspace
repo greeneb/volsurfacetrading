@@ -1,0 +1,58 @@
+{
+    "folders": [
+        {
+            "name": "Project",
+            "path": "c:\\Users\\bagof\\OneDrive - Duke University\\Duke\\Current Classes\\Math 585\\QCLocal\\Sentiment Vol Trading"
+        }
+    ],
+    "settings": {
+        "python.autoComplete.extraPaths": [
+            "c:\\Users\\bagof\\OneDrive - Duke University\\Duke\\Current Classes\\Math 585\\QCLocal\\Library"
+        ],
+        "python.analysis.extraPaths": [
+            "c:\\Users\\bagof\\OneDrive - Duke University\\Duke\\Current Classes\\Math 585\\QCLocal\\Library"
+        ],
+        "files.autoSave": "afterDelay",
+        "files.exclude": {
+            "**.vscode": true,
+            "**.idea": true,
+            "config.json": true,
+            "qc.code-workspace": true,
+            "bin": true,
+            "obj": true,
+            "backtests": true,
+            "live": true,
+            "optimizations": true,
+            "storage": true,
+            "report": true,
+            "__pycache__": true,
+            ".ipynb_checkpoints": true,
+            ".idea": true,
+            ".vscode": true
+        },
+        "files.watcherExclude": {
+            "bin/**": true,
+            "obj/**": true,
+            "backtests/**": true,
+            "live/**": true,
+            "optimizations/**": true,
+            "storage/**": true,
+            "report/**": true,
+            "__pycache__/**": true,
+            ".ipynb_checkpoints/**": true,
+            ".idea/**": true,
+            ".vscode/**": true
+        },
+        "files.readonlyInclude": {
+            "**/*.py": false,
+            "**/*.cs": false,
+            "**/*.ipynb": false,
+            "c:/Users/bagof/OneDrive - Duke University/Duke/Current Classes/Math 585/QCLocal/Pensive Brown Snake/**/*.py": false,
+            "c:/Users/bagof/OneDrive - Duke University/Duke/Current Classes/Math 585/QCLocal/Pensive Brown Snake/**/*.cs": false,
+            "c:/Users/bagof/OneDrive - Duke University/Duke/Current Classes/Math 585/QCLocal/Pensive Brown Snake/**/*.ipynb": false,
+            "c:/Users/bagof/OneDrive - Duke University/Duke/Current Classes/Math 585/QCLocal/Sentiment Vol Trading/**/*.py": false,
+            "c:/Users/bagof/OneDrive - Duke University/Duke/Current Classes/Math 585/QCLocal/Sentiment Vol Trading/**/*.cs": false,
+            "c:/Users/bagof/OneDrive - Duke University/Duke/Current Classes/Math 585/QCLocal/Sentiment Vol Trading/**/*.ipynb": false
+        }
+    }
+}
